@@ -2,6 +2,13 @@
 
 A responsive personal developer profile webpage built as part of the AveFold Software Engineer Practical Assignment using OpenAI Codex.
 
+## Screenshots
+<img src =IMG20261221213259.jpg width = 700 height = 700>
+
+
+
+
+
 ## About the Project
 
 This project is a modern and responsive personal profile card that introduces my professional background, technical skills, and areas of interest in software development and artificial intelligence.
