@@ -5,6 +5,9 @@ A responsive personal developer profile webpage built as part of the AveFold Sof
 ## Screenshots
 <img src =IMG20261221213259.jpg width = 700 height = 700>
 
+<img src =IMG20261221213148.jpg width = 700 height = 700>
+<img src =IMG20261221213359.jpg width = 700 height = 700>
+
 
 
 
