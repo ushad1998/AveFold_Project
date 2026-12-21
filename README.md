@@ -1,4 +1,3 @@
-# AveFold_Project
 # Personal Developer Profile Card
 
 A responsive personal developer profile webpage built as part of the AveFold Software Engineer Practical Assignment using OpenAI Codex.
